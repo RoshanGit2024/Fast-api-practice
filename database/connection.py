@@ -25,11 +25,11 @@ from psycopg2.extras import RealDictCursor
 
 def get_dbconnection():
     conn = psycopg2.connect(
-        host = '192.168.30.14',
-        database="lyfngo_sit",
-        user="lyfngobg1",
-        password="lyfNg0_BG!2k25",
-        port="5432"
+        host = '',
+        database="",
+        user="",
+        password="",
+        port=""
     )
 
     return conn
