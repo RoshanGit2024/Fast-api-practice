@@ -1,7 +1,11 @@
 from fastapi import FastAPI,Request
 from routes.clients import router as cust_routes
 from routes.blogs import router  as blog_routes
+from routes.chat import router as chat_routes
+from dotenv import load_dotenv
 import time
+
+load_dotenv()
 
 app = FastAPI()
 
@@ -23,6 +27,7 @@ async def test_middleware(request:Request,call_next):
 
 app.include_router(cust_routes)
 app.include_router(blog_routes)
+app.include_router(chat_routes)
 
 @app.get('/')
 def home():
